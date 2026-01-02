@@ -40,3 +40,5 @@ The program has not considered a case for multiple warehouses. It always stores 
 
 ### Error Handling
 Error is not handles using try/catch block for SQL executions.
+
+The corrected code has been added to `corrected.py` file.
